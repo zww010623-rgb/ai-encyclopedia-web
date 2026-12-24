@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="cyber">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="icon" type="image/svg+xml" href="../../icon.svg">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>网页摘录浏览器插件 · 本地教学测试页</title>
+  <style>
+    :root {
+      --bg0: #060a14;
+      --bg1: #0b1224;
+      --surface: rgba(16, 25, 48, 0.92);
+      --card: #0e172e;
+      --ink: #eef4ff;
+      --muted: #96aad3;
+      --border: rgba(110, 176, 255, 0.22);
+      --accent: #58d8ff;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      font: 16px/1.7 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    html[data-theme="macaron"] {
+      --bg0: #f6f4fb;
+      --bg1: #efeaf8;
+      --surface: #ffffff;
+      --card: #fdfcff;
+      --ink: #27203a;
+      --muted: #5c5473;
+      --border: #d9cde8;
+      --accent: #4a3591;
+      --ok: #15803d;
+      --warn: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg0), var(--bg1));
+      min-height: 100vh;
+    }
+    main { max-width: 920px; margin: 0 auto; padding: 24px 18px 60px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .theme-btn {
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font: 600 14px/1.2 inherit;
+      cursor: pointer;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: rgba(88, 216, 255, 0.14);
+      border: 1px solid var(--border);
+      color: var(--accent);
+    }
+    .panel {
+      margin-top: 16px;
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    h1 { margin: 8px 0 6px; font-size: clamp(22px, 3.2vw, 30px); line-height: 1.25; }
+    h2 { margin: 0 0 12px; font-size: 18px; color: var(--accent); }
+    p { margin: 8px 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .sample-card {
+      margin: 12px 0;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+    }
+    .sample-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ok);
+      margin-bottom: 6px;
+    }
+    .sample-text {
+      font-size: 16px;
+      line-height: 1.75;
+      margin: 0;
+      user-select: text;
+    }
+    ol.check-list {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: rgba(148, 163, 184, 0.16);
+      color: var(--accent);
+    }
+    .notice {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px dashed var(--warn);
+      font-size: 14px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <span class="badge">🧪 《AI百科知识全书》 · LAB-01 在线验收测试页</span>
+      <button type="button" class="theme-btn" id="themeBtn">⚡ 暗夜科技风（点我切浅马卡龙）</button>
+    </div>
+
+    <section class="panel">
+      <h1>网页摘录浏览器插件 · 本地教学测试页</h1>
+      <p class="muted">
+        本页是《AI百科知识全书》LAB-01 实战课的固定验收基准页。请使用 Chrome 或 Edge 加载同目录下的
+        <code>web-clipper-starter</code>，再在本页完成全部 5 项验收测试。
+      </p>
+      <div class="notice">
+        <strong>本地文件打开提示：</strong>如果你是下载后直接双击本文件（本地文件协议），请先到浏览器扩展管理页开启本扩展的
+        <strong>“允许访问文件网址”</strong>，然后刷新本页；或者用本机 <code>127.0.0.1</code> 静态服务打开本页。
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>📝 测试段落（用鼠标拖选任意一句，再点插件保存）</h2>
+
+      <article class="sample-card" id="sample-1">
+        <div class="sample-tag">测试段落 01 · 推荐用于【正常保存 + 重启恢复 + 重复点击去重】</div>
+        <p class="sample-text">判断一次 AI 实战有没有真正做完，不能只看它生成了多少代码，而要回到真实环境把最小功能装起来、跑一遍正常路径，再把所有失败情形逐项测过。</p>
+      </article>
+
+      <article class="sample-card" id="sample-2">
+        <div class="sample-tag">测试段落 02 · 推荐用于【多条记录追加验证】</div>
+        <p class="sample-text">允许 AI 访问指定文件夹时，应该像发临时门禁卡一样，只开放专门的测试目录，把个人私密资料和外接硬盘挡在授权范围之外。</p>
+      </article>
+
+      <article class="sample-card" id="sample-3">
+        <div class="sample-tag">测试段落 03 · 推荐用于【长句清洗与标点保留验证】</div>
+        <p class="sample-text">系统提示词负责立规矩，应用程序接口负责传消息，模型上下文协议负责统一工具插座，而钩子负责在关键动作前后做程序级硬拦截。</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>✅ 五项失败与功能验收核对清单</h2>
+      <ol class="check-list">
+        <li><strong>保存与重启恢复：</strong>拖选“测试段落 01”的一句话，点击扩展图标并点“保存当前选中文字”。确认列表出现原文与页面标题 <code>网页摘录浏览器插件 · 本地教学测试页</code>，然后完全关闭浏览器再重新打开，再次点开扩展应能完整找回该条记录。</li>
+        <li><strong>未选文字提示：</strong>在页面空白处点一下取消所有选区，再点扩展里的“保存当前选中文字”。应弹出清晰的中文提示，且已保存条数不增加、不出现空白脏记录。</li>
+        <li><strong>重复点击去重：</strong>再次拖选同一句“测试段落 01”并连续点击保存。应提示“已存在并刷新保存时间”，总条数保持不变，不无限重复堆积。</li>
+        <li><strong>受限页面权限解释：</strong>新建标签页打开浏览器内建页（如扩展管理页 <code>chrome://extensions</code> 或 <code>edge://extensions</code>），点击扩展保存按钮。应返回清晰的中文权限不足解释，不报错白屏。</li>
+        <li><strong>零网络外发核查：</strong>在扩展弹窗右键点“检查”打开开发者工具的“网络（Network）”面板，执行保存、刷新、复制和清空操作，全程网络请求应严格为 0 条。</li>
+      </ol>
+    </section>
+  </main>
+  <script src="tp-ae7fcf83.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests
+
+/j/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/s/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/d/*
+  Cache-Control: private, max-age=3600
+  X-Robots-Tag: noindex, noarchive
+
+/m/*
+  Cache-Control: private, max-age=3600
+  X-Robots-Tag: noindex, noarchive
